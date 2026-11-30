@@ -47,7 +47,14 @@ Single invocation measurements are smoke-test observations, not benchmarks. The 
 - [Slidev deck](slides/slides.md)
 - [Release acceptance checklist](docs/release-checklist.md)
 
-The [benchmark workflow passed with raw-sample audit](https://github.com/davidop/mcp-vs-utcp-demo/actions/runs/45523872898). Pages deployment remains unverified. The dashboard imports measured JSON; it does not generate synthetic performance data.
+The [benchmark workflow passed with raw-sample audit](https://github.com/davidop/mcp-vs-utcp-demo/actions/runs/45523872898). A subsequent [Pages deployment workflow](https://github.com/davidop/mcp-vs-utcp-demo/actions/runs/46105486156) completed successfully, including Slidev build, measured evidence generation and audit, and deployment. Public navigation and post-merge release acceptance remain unverified. / El despliegue CI finalizó correctamente; quedan pendientes la navegación pública y la aceptación posterior a la fusión. The dashboard imports measured JSON; it does not generate synthetic performance data.
+
+## Evidence and release limitations / Evidencias y límites de la release
+
+- [Protocol and Agent Framework integration](https://github.com/davidop/mcp-vs-utcp-demo/actions/runs/46105486160): successful dependency installation, integration job and isolated Agent Framework step. Historical evidence, not certification of current main.
+- [Accessibility issue #4](https://github.com/davidop/mcp-vs-utcp-demo/issues/4): remediation verification and manual evaluation remain open; no WCAG conformity claim.
+- [Accessibility statement](ACCESSIBILITY.md) and [audit register](docs/accessibility-audit.md).
+- Historical CI success does not establish that the current release candidate passes every acceptance gate. / La CI histórica no certifica todos los criterios del candidato actual.
 
 ## Official references
 - https://modelcontextprotocol.io/
