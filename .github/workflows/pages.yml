@@ -72,12 +72,15 @@ jobs:
       - name: Preserve independently built site
         uses: actions/upload-artifact@v4
         with:
-          name: engineering-lab-site
+          name: engineering-lab-site-${{ github.run_attempt }}
           path: site
           if-no-files-found: error
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
